@@ -1,0 +1,9 @@
+URL handle,Title,Description,Vendor,Type,Tags,Option1 name,Option1 value,SKU
+classic-tee,100% Cotton Classic Tee,"<p>Soft everyday tee.</p><ul><li>Fabric: 60% cotton, 40% polyester</li><li>Machine washable</li></ul>",Example Co,Tops,tee,Size,S,TEE-S
+classic-tee,,,,,,,M,TEE-M
+blue-mug,Blue Stoneware Mug 350ml,<p>Holds 250ml. Dishwasher safe.</p><p>Hand wash only to protect the glaze.</p>,Example Co,Kitchen,mug,Color,White,MUG-W
+travel-wallet,Leather Travel Wallet,<p>A slim wallet made from PU leather with six card slots.</p>,Example Co,Accessories,wallet,Title,Default Title,WAL-1
+pantry-jars,Glass Pantry Jars Set of 6,<p>This set of 4 jars keeps dry food fresh.</p>,Example Co,Kitchen,jars,Title,Default Title,JAR-1
+balm,Vegan Hand Balm 50ml,<p>Shea butter and beeswax in a 50 ml tin.</p>,Example Co,Care,balm,Title,Default Title,BALM-1
+socks,Cushioned Running Socks,"<p>75% cotton, 25% nylon, 5% elastane.</p>",Example Co,Socks,socks,Size,One size,SOCK-1
+plain-tote,Canvas Tote Bag,"<p>Heavy 100% cotton canvas tote with a reinforced base.</p>",Example Co,Bags,tote,Color,Natural,TOTE-1

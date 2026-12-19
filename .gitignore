@@ -1,0 +1,7 @@
+node_modules/
+.env
+*.log
+# your own exports and reports stay local; keep the samples only
+*.csv
+!examples/*.csv
+consistency-report.*

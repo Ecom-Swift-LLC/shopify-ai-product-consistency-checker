@@ -1,0 +1,45 @@
+{
+  "name": "shopify-ai-product-consistency-checker",
+  "version": "1.0.0",
+  "description": "Find Shopify product pages that contradict themselves: materials, pack counts, sizes, colours and care claims. Rules need no key; Claude can look for the rest, with every quote checked.",
+  "main": "src/index.js",
+  "bin": {
+    "spcc": "bin/spcc.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.3"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "shopify",
+    "product-data",
+    "product-page",
+    "data-quality",
+    "ecommerce",
+    "claude",
+    "anthropic",
+    "ai"
+  ],
+  "license": "MIT",
+  "author": "Ecom Swift LLC",
+  "homepage": "https://github.com/Ecom-Swift-LLC/shopify-ai-product-consistency-checker",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ecom-Swift-LLC/shopify-ai-product-consistency-checker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ecom-Swift-LLC/shopify-ai-product-consistency-checker/issues"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.8.0"
+  }
+}
